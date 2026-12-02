@@ -1,5 +1,5 @@
 param(
-    [ValidateSet("all", "en", "zh")]
+    [ValidateSet("all", "en", "zh", "systems")]
     [string]$Target = "all"
 )
 
@@ -8,8 +8,20 @@ $repoRoot = $PSScriptRoot
 $sourceDir = Join-Path $repoRoot "cv\current"
 $buildDir = Join-Path $sourceDir "build"
 $webCvDir = Join-Path $repoRoot "docs\assets\cv"
+$toolTempDir = Join-Path $buildDir "tmp"
+$texConfigDir = Join-Path $buildDir "miktex-config"
+$texDataDir = Join-Path $buildDir "miktex-data"
 
-New-Item -ItemType Directory -Force -Path $buildDir, $webCvDir | Out-Null
+New-Item -ItemType Directory -Force -Path `
+    $buildDir, $webCvDir, $toolTempDir, $texConfigDir, $texDataDir | Out-Null
+
+# Keep MiKTeX temporary and log data off the often-full system drive.
+$env:TMP = $toolTempDir
+$env:TEMP = $toolTempDir
+$env:TMPDIR = $toolTempDir
+$env:MIKTEX_USERCONFIG = $texConfigDir
+$env:MIKTEX_USERDATA = $texDataDir
+
 Push-Location $sourceDir
 
 try {
@@ -29,6 +41,21 @@ try {
             -Destination (Join-Path $sourceDir "CV_zh.pdf") -Force
         Copy-Item -LiteralPath (Join-Path $sourceDir "CV_zh.pdf") `
             -Destination (Join-Path $webCvDir "CV_zh.pdf") -Force
+    }
+
+    if ($Target -in @("all", "systems")) {
+        pdflatex -interaction=nonstopmode -halt-on-error -file-line-error `
+            -output-directory=build CV_systems.tex
+        if ($LASTEXITCODE -ne 0) {
+            throw "Compilation failed for CV_systems.tex"
+        }
+        pdflatex -interaction=nonstopmode -halt-on-error -file-line-error `
+            -output-directory=build CV_systems.tex
+        if ($LASTEXITCODE -ne 0) {
+            throw "Second compilation failed for CV_systems.tex"
+        }
+        Copy-Item -LiteralPath (Join-Path $buildDir "CV_systems.pdf") `
+            -Destination (Join-Path $sourceDir "CV_systems.pdf") -Force
     }
 
     Write-Host "CV build complete ($Target): $sourceDir"

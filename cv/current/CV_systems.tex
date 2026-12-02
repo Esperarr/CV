@@ -1,0 +1,253 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% !TEX program = pdflatex
+% Medium Length Professional CV
+% LaTeX Template
+% Version 2.0 (8/5/13)
+%
+% This template has been downloaded from:
+% http://www.LaTeXTemplates.com
+%
+% Original author:
+% Trey Hunner (http://www.treyhunner.com/)
+%
+% Important note:
+% This template requires the resume.cls file to be in the same directory as the
+% .tex file. The resume.cls file provides the resume style used for structuring the
+% document.
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+% Revised for graduate school applications.
+% Search for "TODO" to find places where you should fill in real facts/numbers.
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%----------------------------------------------------------------------------------------
+%	PACKAGES AND OTHER DOCUMENT CONFIGURATIONS 
+%----------------------------------------------------------------------------------------
+ 
+\documentclass{resume} % Use the custom resume.cls style 
+\usepackage[dvipsnames]{xcolor}
+\usepackage{hyperref}
+\usepackage[left=0.4 in,top=0.3 in,right=0.4 in,bottom=0.3in]{geometry} % Document margins
+\newcommand{\tab}[1]{\hspace{.2667\textwidth}\rlap{#1}}
+\newcommand{\itab}[1]{\hspace{0em}\rlap{#1}}
+\name{Qingyang Zhou} % Your name 
+\address{Tsinghua University, Haidian, Beijing} % Your address
+%\address{123 Pleasant Lane \\ City, State 12345} % Your secondary addess (optional) 
+\address{+86 13269109251 \\ qy-zhou22@mails.tsinghua.edu.cn} % Your phone number and email
+% TODO: your old PDF did not show the ORCID line, so resume.cls may only print 3 address lines.
+% If ORCID is missing in the compiled PDF, merge it into the line below.
+\address{https://orcid.org/0009-0004-4448-7663}
+\address{https://esperarr.github.io/CV/ \\ https://github.com/Esperarr}
+
+\definecolor{TsinghuaPurple}{cmyk}{0.58,0.90,0,0}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=TsinghuaPurple,
+  urlcolor=TsinghuaPurple,
+  citecolor=TsinghuaPurple,
+  pdftitle={Qingyang Zhou - Curriculum Vitae},
+  pdfauthor={Qingyang Zhou}
+}
+\renewenvironment{rSection}[1]{
+\sectionskip
+\textcolor{TsinghuaPurple}{\MakeUppercase{#1}}
+\sectionlineskip
+\hrule
+\begin{list}{}{
+%\setlength{\leftmargin}{1.5em}
+\setlength{\leftmargin}{0em}
+\setlength{\topsep}{4pt}
+\setlength{\parsep}{0pt}
+}
+\item[]
+}{
+\end{list}
+}
+
+\renewenvironment{rSubsection}[4]{
+ {\bf #1} \hfill {#2}
+ \ifthenelse{\equal{#3}{}}{}{
+  \\
+  {\em #3}
+ }
+ \begin{list}{$\cdot$}{
+  \setlength{\leftmargin}{1.0em}
+  \setlength{\itemsep}{0.15em}
+  \setlength{\topsep}{0.15em}
+  \setlength{\parsep}{0pt}
+  \setlength{\partopsep}{0pt}
+ }
+}{
+ \end{list}
+ \vspace{0.2em}
+}
+
+
+\begin{document}  
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\def\sectionskip{\vspace{8pt}}
+\def\sectionlineskip{\vspace{1pt}}
+
+%----------------------------------------------------------------------------------------
+%	EDUCATION SECTION
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{Education}
+
+{\bf Tsinghua University} \hfill
+{September 2022 -- Expected 2027}\\
+\href{https://www.xyc.tsinghua.edu.cn/index.htm}{Xinya College} \& \href{https://www.cs.tsinghua.edu.cn/}{Department of Computer Science and Technology}
+\\
+Selected coursework: Complex Analysis (A+), Media Computing (A+), Database Special Topic Training (A+), Introduction to Artificial Intelligence, Introduction to Machine Learning, Fundamentals of Computer Graphics. % TODO: add grades for the other courses, or keep as is
+
+\end{rSection} 
+
+%--------------------------------------------------------------------------------------
+%   MANUSCRIPTS
+%--------------------------------------------------------------------------------------
+\begin{rSection}{Manuscripts} \itemsep -3pt
+% Both papers were submitted but not accepted, so they are listed as unpublished manuscripts
+% (do NOT write "under review", "submitted to publication" or "accepted").
+{\textbf{``Curriculum Multi-Reward Reinforcement Learning for Customized Text-to-Image Generation''}\\
+ \textit{Yuwei Zhou, Xin Wang, Hong Chen, Yipeng Zhang, \textbf{Qingyang Zhou}, Wenwu Zhu}\\
+ \href{https://openreview.net/pdf?id=kiGUqX6Gct}{OpenReview}\quad \href{https://esperarr.github.io/CV/assets/papers/Curriculum_Multi_Reward.pdf}{Paper PDF}}
+
+ {\textbf{``Towards Mutually Illuminative Collaborative Human--AI Deliberate Discussion''}\\
+ % TODO: "Zhenhui" is missing a surname; please complete it.
+ \textit{Zipeng Zhang, Shiwei Wu, Ran Ran, \textbf{Qingyang Zhou}, Ranrui Ma, Jiaye Leng, Jian Zeng, Zhenhui, Chun Yu}\\
+ \href{https://esperarr.github.io/CV/assets/papers/Towards_Mutually_Illuminative_Collaborative_Human\%E2\%80\%93AI_Deliberate_Discussion.pdf}{Paper PDF}}
+ 
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%	RESEARCH EXPERIENCE (reverse chronological by end date)
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{Research Experience}
+
+\begin{rSubsection}{Research Intern, Information Retrieval Lab}{March 2025 -- June 2025}{\href{http://www.thuir.cn/}{Tsinghua University Information Retrieval Lab}}{}
+\item Surveyed recommendation-model literature and reproduced open-source FM and DeepFM baselines.
+\item Integrated sparse autoencoder (SAE) modules into recommendation models and ran interpretability experiments.
+\end{rSubsection}
+
+\begin{rSubsection}{Research Intern, Pervasive Human-Computer Interaction Lab}{January 2025 -- April 2025}{\href{https://pi.cs.tsinghua.edu.cn/}{Tsinghua University Pervasive Human-Computer Interaction Laboratory}}{}
+\item Surveyed and presented literature on aligning human and AI thought processes, informing the research direction.
+\item Designed and implemented core modules of a human--AI interactive writing assistant for collaborative ideation.
+\item Co-authored ``Towards Mutually Illuminative Collaborative Human--AI Deliberate Discussion'' (see Manuscripts).
+\end{rSubsection}
+
+\begin{rSubsection}{Research Intern, Multimedia and Network Big Data Lab}{February 2024 -- June 2024}{\href{https://mn.cs.tsinghua.edu.cn/index/index.html}{Tsinghua University Multimedia and Network Big Data Lab}}{}
+\item Led the reproduction of multimodal-LLM experiments for a video-generation project combining LLMs with diffusion models; reported results at group meetings.
+\item Debugged experimental code for diffusion-based personalized image generation.
+\item Co-authored ``Curriculum Multi-Reward Reinforcement Learning for Customized Text-to-Image Generation'' (see Manuscripts).
+\end{rSubsection}
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%	INDUSTRY EXPERIENCE
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{Industry Experience}
+ 
+\begin{rSubsection}{Client Development Engineer Intern, Tencent}{May 2026 -- August 2026}{Tencent LightSpeed Studios (IEG)}{}
+\item Diagnosed and fixed NavMesh movement issues in battle, including terrain stutter and corner sticking; corrected dash destinations outside the map while preserving valid paths through obstacles.
+\item Wrote a Scene-view debugging script that visualizes NavMesh targets, joystick direction, and recent movement trajectories, with automatic stuck detection.
+\item Built an in-battle GM panel for FPS, performance, version, and time overlays, and developed UI for captain selection and main-city interactions; documented the NavMesh baking workflow.
+\end{rSubsection}  
+ 
+\end{rSection}
+
+%-------------------------------------------------------------------------------
+%	PROJECTS (reverse chronological)
+%-------------------------------------------------------------------------------
+
+\begin{rSection}{Selected Projects}
+
+\begin{rSubsection}{Path Tracing Renderer \href{https://github.com/Esperarr/TinyPathTracer}{\small[Source code]}}{June 2026}{Computer Graphics Course Project}{}
+\item Built a C++ renderer supporting Whitted-style ray tracing and Monte Carlo path tracing with Russian roulette termination.
+\item Implemented PBR shading with GGX importance sampling (isotropic/anisotropic), Cook--Torrance BRDF, Fresnel--Schlick, and OBJ UV texture mapping for diffuse, mirror, glass, and glossy materials.
+\item Added BVH acceleration for 100k+ face meshes, area/point/directional/spot lighting, depth of field, MSAA, gamma correction, and OpenMP parallelization.
+\end{rSubsection}
+
+%------------------------------------------------
+
+\begin{rSubsection}{HuaDB Relational Kernel \href{https://github.com/Esperarr/huadb-relational-kernel}{\small[Source code]}}{February 2026 -- June 2026}{Database Special Topic Training Course Project}{}
+\item Implemented slotted-page storage, an LRU buffer pool, ARIES-style recovery, snapshot visibility, locking, Volcano-style execution, query optimization, and B+ tree indexing.
+\item Validated storage, recovery, transaction, execution, and optimization paths with 35 SQL logic tests.
+\end{rSubsection}
+
+%------------------------------------------------
+
+\begin{rSubsection}{Five-Stage Pipeline CPU \href{https://github.com/Esperarr/thinpad-pipelined-core}{\small[Source code]}}{November 2025 -- December 2025}{Computer Organization Course Project}{}
+\item Implemented a five-stage pipelined RISC-V CPU in SystemVerilog covering 19 basic instructions plus extensions, with data forwarding, control-signal generation, and hazard handling; validated through Vivado simulation.
+\end{rSubsection}
+
+%-------------------------------------------------
+
+\begin{rSubsection}{rCore RISC-V Operating System Labs \href{https://github.com/Esperarr/rcore-riscv-kernel}{\small[Source code]}}{February 2025 -- June 2025}{Operating Systems Course Project}{}
+\item Extended a Rust RISC-V kernel with range-aware virtual memory, direct ELF process creation, stride scheduling, and user/kernel trap handling.
+\item Implemented filesystem hard-link lifetime management and request-time deadlock detection across mutexes and semaphores.
+\end{rSubsection}
+
+%-------------------------------------------------
+
+\begin{rSubsection}{MiniDecaf RISC-V Compiler \href{https://github.com/Esperarr/minidecaf-riscv-compiler}{\small[Source code]}}{September 2024 -- December 2024}{Principles and Practice of Compiler Construction Course Project}{}
+\item Implemented semantic analysis, AST-to-TAC lowering, CFG construction, liveness analysis, register allocation, and RISC-V instruction emission for functions, recursion, and loop control.
+\end{rSubsection}
+
+%-------------------------------------------------
+
+\begin{rSubsection}{Intelligent Agent-Based Game ``Generals'' \href{https://gitee.com/xiaoaojianghu425/generals_impact_logic}{\small[Source code]}}{September 2023 -- May 2024}{Major Project in the 28th Tsinghua University Intelligent Agent Competition}{}
+\item Led development of the competition's turn-based strategy game, hosted at \href{https://www.saiblo.net/game/35}{saiblo.net/game/35}.
+\item Implemented the backend game logic with unit tests, built \href{https://gitee.com/xiaoaojianghu425/generals_-impact_-sdk_-cpp}{C++} and \href{https://gitee.com/xiaoaojianghu425/generals_-impact_-sdk_-python}{Python} SDKs with documentation, and provided technical support to participants throughout the competition.
+\end{rSubsection}  
+
+\end{rSection}
+
+%-----------------------------------------------------------------------------
+%	TEACHING AND SERVICE
+%-----------------------------------------------------------------------------
+
+\begin{rSection}{Teaching and Service}
+
+\begin{rSubsection}{Volunteer Teaching Assistant (Programming and Algorithms)}{September 2025 -- Present}{\href{https://learning.tsinghua.edu.cn/zxgk/ywjs.htm}{Tsinghua University, Center for Student Learning and Development}}{}
+\item Provide drop-in tutoring in C/C++, data structures, and algorithms, covering debugging, algorithm design, and core concepts.
+\end{rSubsection}
+
+%------------------------------------------------
+
+\begin{rSubsection}{Secretary, Intelligent Agent Department}{February 2023 -- Present}{\href{https://net9.org/home/}{Tsinghua Student Science and Technology Association}}{}
+\item Develop games and organize events for the Tsinghua Intelligent Agent Competition; led development of ``Generals'' for the 28th edition (see Projects).
+\end{rSubsection}  
+
+%------------------------------------------------
+
+\begin{rSubsection}{Tutor, Tsinghua University Science and Engineering Summer Camp}{July 2024 -- August 2024}{2024 Science and Engineering Summer Camp, I6 Class Tutor}{}
+\item Provided technical guidance and mentored teams in intelligent robot design and cardboard-bridge construction.
+\end{rSubsection}
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%	Skills
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{Skills}
+
+% TODO: if you are not comfortable being asked about Java, JavaScript/TypeScript or Rust in an interview, remove them.
+\begin{tabular}{ @{} >{\bfseries}l @{\hspace{3ex}} >{\raggedright\arraybackslash}p{0.665\textwidth} }
+Languages & Chinese (native), English (TOEFL 108), Spanish (basic)\\
+Programming & Python, C/C++, C\#, SystemVerilog, Java, JavaScript/TypeScript, Rust\\
+AI/Machine Learning & PyTorch, NumPy, fundamentals of machine learning and deep learning\\
+Graphics/Game Development & OpenGL, Unity, path tracing, rendering pipelines\\
+Tools & Git, Linux, Docker, LaTeX, Markdown\\
+ 
+\end{tabular}   
+
+\end{rSection}
+
+\end{document}
