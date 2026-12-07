@@ -43,10 +43,10 @@ Department of Computer Science and Technology, Tsinghua University: [Department 
 - Developed a GM panel for debugging and performance stats toggling and built the game control panel UI for the 2V2 battle mode.
 
 
-##### **Scientific Research Internship at Multimedia and Network Big Data Lab** 
+##### **Scientific Research Internship at Media and Network Big Data Lab** 
 
 📅 *February 2024 - June 2024*  
-[📍 Tsinghua University Multimedia and Network Big Data Lab](https://mn.cs.tsinghua.edu.cn/index/index.html)  
+[📍 Tsinghua University Media and Network Big Data Lab](https://zhouyw16.github.io/index.html)  
 
 - Participated in the research project *"Video Generation System Combining Large Language Models with Diffusion Models."*  
 - Conducted research on **diffusion models** and **personalized image generation**.  
