@@ -1,5 +1,7 @@
 # Qingyang Zhou (周轻扬)
 
+<link rel="stylesheet" href="assets/css/photo-carousel.css?v=2">
+
 <p align="right"><a href="index_zh.html">中文</a> | <strong>English</strong></p>
 
 ###### ——**Computer Science Undergraduate | Researcher**
@@ -28,6 +30,7 @@
   </div>
   <p class="qz-photo-carousel__status" data-carousel-status aria-live="polite">Photo 1 of 2</p>
 </section>
+<script src="assets/js/photo-carousel.js?v=2"></script>
 
 ## **▪️Education**  
 

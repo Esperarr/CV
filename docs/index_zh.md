@@ -1,5 +1,7 @@
 # 周轻扬 (Qingyang Zhou)
 
+<link rel="stylesheet" href="assets/css/photo-carousel.css?v=2">
+
 <p align="right"><strong>中文</strong> | <a href="index.html">English</a></p>
 
 ###### ——**计算机科学与技术本科生**
@@ -27,6 +29,7 @@
   </div>
   <p class="qz-photo-carousel__status" data-carousel-status aria-live="polite">第 1 张，共 2 张</p>
 </section>
+<script src="assets/js/photo-carousel.js?v=2"></script>
 
 ## **▪️教育背景**
 
