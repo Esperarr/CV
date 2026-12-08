@@ -5,7 +5,28 @@
 ###### ——**计算机科学与技术本科生**
 
 **📍清华大学**
-![个人照片](assets/photos/pic2.jpg)
+
+<section class="qz-photo-carousel" data-photo-carousel role="region" aria-roledescription="轮播图" aria-label="个人照片" tabindex="0">
+  <div class="qz-photo-carousel__viewport" data-carousel-viewport>
+    <figure class="qz-photo-carousel__slide is-active" data-carousel-slide role="group" aria-roledescription="幻灯片" aria-label="第 1 张，共 2 张" aria-hidden="false">
+      <img class="qz-photo-carousel__image" src="assets/photos/pic2.jpg" alt="日落下在户外的周轻扬" width="5568" height="3712" loading="eager" decoding="async" draggable="false">
+    </figure>
+    <figure class="qz-photo-carousel__slide" data-carousel-slide role="group" aria-roledescription="幻灯片" aria-label="第 2 张，共 2 张" aria-hidden="true">
+      <img class="qz-photo-carousel__image" src="assets/photos/pic3.png" alt="戴眼镜的周轻扬" width="718" height="541" loading="lazy" decoding="async" draggable="false">
+    </figure>
+  </div>
+  <button class="qz-photo-carousel__button qz-photo-carousel__button--previous" type="button" data-carousel-previous aria-label="上一张照片">
+    <span aria-hidden="true">&#10094;</span>
+  </button>
+  <button class="qz-photo-carousel__button qz-photo-carousel__button--next" type="button" data-carousel-next aria-label="下一张照片">
+    <span aria-hidden="true">&#10095;</span>
+  </button>
+  <div class="qz-photo-carousel__dots" aria-label="选择照片">
+    <button class="qz-photo-carousel__dot is-active" type="button" data-carousel-dot aria-label="显示第 1 张照片" aria-pressed="true"></button>
+    <button class="qz-photo-carousel__dot" type="button" data-carousel-dot aria-label="显示第 2 张照片" aria-pressed="false"></button>
+  </div>
+  <p class="qz-photo-carousel__status" data-carousel-status aria-live="polite">第 1 张，共 2 张</p>
+</section>
 
 ## **▪️教育背景**
 

@@ -6,7 +6,28 @@
 
 **📍Tsinghua University**  
 <!-- **Research Interests:** AI, 3D Vision&Reconstruction, Computer Graphics, Computer Vision, LLM, ML Security   -->
-![Portrait](assets/photos/pic2.jpg)
+
+<section class="qz-photo-carousel" data-photo-carousel role="region" aria-roledescription="carousel" aria-label="Portrait photos" tabindex="0">
+  <div class="qz-photo-carousel__viewport" data-carousel-viewport>
+    <figure class="qz-photo-carousel__slide is-active" data-carousel-slide role="group" aria-roledescription="slide" aria-label="Photo 1 of 2" aria-hidden="false">
+      <img class="qz-photo-carousel__image" src="assets/photos/pic2.jpg" alt="Qingyang Zhou outdoors at sunset" width="5568" height="3712" loading="eager" decoding="async" draggable="false">
+    </figure>
+    <figure class="qz-photo-carousel__slide" data-carousel-slide role="group" aria-roledescription="slide" aria-label="Photo 2 of 2" aria-hidden="true">
+      <img class="qz-photo-carousel__image" src="assets/photos/pic3.png" alt="Portrait of Qingyang Zhou wearing glasses" width="718" height="541" loading="lazy" decoding="async" draggable="false">
+    </figure>
+  </div>
+  <button class="qz-photo-carousel__button qz-photo-carousel__button--previous" type="button" data-carousel-previous aria-label="Show previous photo">
+    <span aria-hidden="true">&#10094;</span>
+  </button>
+  <button class="qz-photo-carousel__button qz-photo-carousel__button--next" type="button" data-carousel-next aria-label="Show next photo">
+    <span aria-hidden="true">&#10095;</span>
+  </button>
+  <div class="qz-photo-carousel__dots" aria-label="Choose a photo">
+    <button class="qz-photo-carousel__dot is-active" type="button" data-carousel-dot aria-label="Show photo 1" aria-pressed="true"></button>
+    <button class="qz-photo-carousel__dot" type="button" data-carousel-dot aria-label="Show photo 2" aria-pressed="false"></button>
+  </div>
+  <p class="qz-photo-carousel__status" data-carousel-status aria-live="polite">Photo 1 of 2</p>
+</section>
 
 ## **▪️Education**  
 

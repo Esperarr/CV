@@ -17,6 +17,7 @@
         <link href="css/base.css" rel="stylesheet">
         <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
         <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <link href="assets/css/photo-carousel.css" rel="stylesheet">
         <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
         <script>hljs.highlightAll();</script> 
     </head>
@@ -90,15 +91,15 @@
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-bs-level="2"><a href="#_8" class="nav-link">▪️学生工作</a>
+            <li class="nav-item" data-bs-level="2"><a href="#_9" class="nav-link">▪️学生工作</a>
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-bs-level="2"><a href="#_12" class="nav-link">▪️技能</a>
+            <li class="nav-item" data-bs-level="2"><a href="#_13" class="nav-link">▪️技能</a>
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-bs-level="2"><a href="#_13" class="nav-link">▪️项目</a>
+            <li class="nav-item" data-bs-level="2"><a href="#_14" class="nav-link">▪️项目</a>
               <ul class="nav flex-column">
               </ul>
             </li>
@@ -113,8 +114,29 @@
 <p align="right"><strong>中文</strong> | <a href="index.html">English</a></p>
 
 <h6 id="_1">——<strong>计算机科学与技术本科生</strong></h6>
-<p><strong>📍清华大学</strong>
-<img alt="个人照片" src="assets/photos/pic2.jpg" /></p>
+<p><strong>📍清华大学</strong></p>
+<section class="qz-photo-carousel" data-photo-carousel role="region" aria-roledescription="轮播图" aria-label="个人照片" tabindex="0">
+  <div class="qz-photo-carousel__viewport" data-carousel-viewport>
+    <figure class="qz-photo-carousel__slide is-active" data-carousel-slide role="group" aria-roledescription="幻灯片" aria-label="第 1 张，共 2 张" aria-hidden="false">
+      <img class="qz-photo-carousel__image" src="assets/photos/pic2.jpg" alt="日落下在户外的周轻扬" width="5568" height="3712" loading="eager" decoding="async" draggable="false">
+    </figure>
+    <figure class="qz-photo-carousel__slide" data-carousel-slide role="group" aria-roledescription="幻灯片" aria-label="第 2 张，共 2 张" aria-hidden="true">
+      <img class="qz-photo-carousel__image" src="assets/photos/pic3.png" alt="戴眼镜的周轻扬" width="718" height="541" loading="lazy" decoding="async" draggable="false">
+    </figure>
+  </div>
+  <button class="qz-photo-carousel__button qz-photo-carousel__button--previous" type="button" data-carousel-previous aria-label="上一张照片">
+    <span aria-hidden="true">&#10094;</span>
+  </button>
+  <button class="qz-photo-carousel__button qz-photo-carousel__button--next" type="button" data-carousel-next aria-label="下一张照片">
+    <span aria-hidden="true">&#10095;</span>
+  </button>
+  <div class="qz-photo-carousel__dots" aria-label="选择照片">
+    <button class="qz-photo-carousel__dot is-active" type="button" data-carousel-dot aria-label="显示第 1 张照片" aria-pressed="true"></button>
+    <button class="qz-photo-carousel__dot" type="button" data-carousel-dot aria-label="显示第 2 张照片" aria-pressed="false"></button>
+  </div>
+  <p class="qz-photo-carousel__status" data-carousel-status aria-live="polite">第 1 张，共 2 张</p>
+</section>
+
 <h2 id="_2"><strong>▪️教育背景</strong></h2>
 <p>2022 年 9 月至今
 <strong>清华大学</strong></p>
@@ -128,7 +150,7 @@
 <p><em>Zipeng Zhang, Shiwei Wu, Ran Ran, <strong>Qingyang Zhou</strong>, Ranrui Ma, Jiaye Leng, Jian Zeng, Zhenhui, Chun Yu</em>
 <a href="assets/papers/Towards_Mutually_Illuminative_Collaborative_Human%E2%80%93AI_Deliberate_Discussion.pdf">[论文 PDF]</a></p>
 <h2 id="_4"><strong>▪️实习与科研经历</strong></h2>
-<h5 id="ieg"><strong>腾讯客户端开发实习生</strong></h5>
+<h5 id="_5"><strong>腾讯客户端开发实习生</strong></h5>
 <p>📅 <em>2026 年 5 月 - 2026 年 8 月</em>
 📍 腾讯光子工作室（IEG）</p>
 <ul>
@@ -136,7 +158,7 @@
 <li>实现将NPC寻路路径可视化的脚本，便于项目调试优化。</li>
 <li>开发用于运行时调试和性能统计切换的 GM 面板，以及 2V2 战斗模式控制界面。</li>
 </ul>
-<h5 id="_5"><strong>清华大学多媒体与网络大数据实验室科研实习</strong></h5>
+<h5 id="_6"><strong>清华大学多媒体与网络大数据实验室科研实习</strong></h5>
 <p>📅 <em>2024 年 2 月 - 2024 年 6 月</em>
 <a href="https://mn.cs.tsinghua.edu.cn/index/index.html">📍 清华大学多媒体与网络大数据实验室</a></p>
 <ul>
@@ -144,7 +166,7 @@
 <li>研究扩散模型与个性化图像生成。</li>
 <li>参与 <em>Curriculum Multi-Reward Reinforcement Learning for Customized Text-to-Image Generation</em> 的研究与论文准备。</li>
 </ul>
-<h5 id="_6"><strong>清华大学泛在式人机交互实验室科研实习</strong></h5>
+<h5 id="_7"><strong>清华大学泛在式人机交互实验室科研实习</strong></h5>
 <p>📅 <em>2025 年 1 月 - 2025 年 4 月</em>
 <a href="https://pi.cs.tsinghua.edu.cn/">📍 清华大学泛在式人机交互实验室</a></p>
 <ul>
@@ -152,36 +174,36 @@
 <li>开发支持协同创意生成的人机交互式写作助手。</li>
 <li>参与 <em>Towards Mutually Illuminative Collaborative Human–AI Deliberate Discussion</em> 的研究与论文准备。</li>
 </ul>
-<h5 id="_7"><strong>清华大学信息检索实验室科研实习</strong></h5>
+<h5 id="_8"><strong>清华大学信息检索实验室科研实习</strong></h5>
 <p>📅 <em>2025 年 3 月 - 2025 年 6 月</em>
 <a href="http://www.thuir.cn/">📍 清华大学信息检索实验室</a></p>
 <ul>
 <li>研究并改进FM、DeepFM、AFM等传统推荐模型。</li>
 <li>在推荐模型中加入基于SAE插件，以增强模型的可解释性、可控性和透明度。</li>
 </ul>
-<h2 id="_8"><strong>▪️学生工作</strong></h2>
-<h5 id="_9"><strong>计算机系科协智能体部干事</strong></h5>
+<h2 id="_9"><strong>▪️学生工作</strong></h2>
+<h5 id="_10"><strong>计算机系科协智能体部干事</strong></h5>
 <p>📅 <em>2023 年 2 月 - 2025 年</em>
 📍 清华大学计算机科学与技术系学生科协智能体部，<a href="https://net9.org/home/">计算机系科协</a></p>
 <ul>
 <li>参与第 28 届清华大学智能体大赛的游戏开发与活动组织工作。</li>
 <li>主要负责智能体游戏 <strong>Generals</strong> 的开发，主要负责后端逻辑开发、SDK、文档等。</li>
 </ul>
-<h5 id="_10"><strong>清华大学答疑坊志愿者</strong></h5>
+<h5 id="_11"><strong>清华大学答疑坊志愿者</strong></h5>
 <p>📅 <em>2025 年 9 月至今</em>
 📍 清华大学学生学习与发展指导中心，<a href="https://learning.tsinghua.edu.cn/zxgk/ywjs.htm">答疑坊</a></p>
 <ul>
 <li>为本科生提供 C/C++ 程序设计、数据结构与算法等课程答疑。</li>
 <li>帮助学生调试代码、理解算法设计思路和核心编程概念。</li>
 </ul>
-<h5 id="_11"><strong>清华大学科技与工程全国高中生暑期夏令营辅导员</strong></h5>
+<h5 id="_12"><strong>清华大学科技与工程全国高中生暑期夏令营辅导员</strong></h5>
 <p>📅 <em>2024 年 7 月 - 2024 年 8 月</em>
 📍 清华大学科技与工程全国高中生暑期夏令营</p>
 <ul>
 <li>负责活动组织、专业问题答疑及活动引导。</li>
 <li>组织并带领智能机器人设计、纸桥搭建等工程实践项目。</li>
 </ul>
-<h2 id="_12"><strong>▪️技能</strong></h2>
+<h2 id="_13"><strong>▪️技能</strong></h2>
 <table>
 <thead>
 <tr>
@@ -208,7 +230,7 @@
 </tr>
 </tbody>
 </table>
-<h2 id="_13"><strong>▪️项目</strong></h2>
+<h2 id="_14"><strong>▪️项目</strong></h2>
 <h5 id="generals"><strong>智能体游戏 “Generals”</strong></h5>
 <p><em>2023 年 9 月 - 2024 年 5 月</em>
 第 28 届清华大学智能体大赛重点项目
@@ -217,7 +239,7 @@
 <li>面向智能体大赛开发的回合制策略游戏。</li>
 <li>负责后端逻辑、单元测试、调试、参赛 SDK、技术文档及参赛答疑。</li>
 </ul>
-<h5 id="_14"><strong>路径追踪渲染器</strong></h5>
+<h5 id="_15"><strong>路径追踪渲染器</strong></h5>
 <p><em>2026 年 6 月</em>
 清华大学计算机图形学课程项目
 <a href="https://github.com/Esperarr/TinyPathTracer">[查看源码]</a></p>
@@ -226,7 +248,7 @@
 <li>实现 GGX 微表面重要性采样、Cook–Torrance BRDF、Fresnel Schlick 材质模型，以及 NEE + MIS、景深、MSAA、Gamma 校正和 OpenMP 并行。</li>
 <li>使用 BVH 加速 10 万面以上的复杂网格。</li>
 </ul>
-<h5 id="_15"><strong>文本情感分析模型</strong></h5>
+<h5 id="_16"><strong>文本情感分析模型</strong></h5>
 <p><em>2024 年 5 月</em>
 课程项目
 <a href="https://github.com/Esperarr/SentimentAnalysis">[查看源码]</a></p>
@@ -271,6 +293,7 @@ Java 课程大型项目
                 shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
         </script>
         <script src="js/base.js"></script>
+        <script src="assets/js/photo-carousel.js"></script>
         <script src="search/main.js"></script>
 
         <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">

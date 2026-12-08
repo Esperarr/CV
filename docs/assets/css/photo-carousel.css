@@ -1,0 +1,180 @@
+.qz-photo-carousel {
+    position: relative;
+    width: 100%;
+    max-width: 620px;
+    margin: 20px 0 34px;
+    outline: none;
+    user-select: none;
+}
+
+.qz-photo-carousel:focus-visible .qz-photo-carousel__viewport {
+    outline: 3px solid rgba(13, 110, 253, 0.55);
+    outline-offset: 4px;
+}
+
+.qz-photo-carousel__viewport {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    border-radius: 18px;
+    background: rgba(15, 23, 42, 0.08);
+    box-shadow: 0 16px 38px rgba(15, 23, 42, 0.16);
+    cursor: grab;
+    isolation: isolate;
+    touch-action: pan-y;
+}
+
+.qz-photo-carousel__viewport.is-dragging {
+    cursor: grabbing;
+}
+
+.qz-photo-carousel__slide {
+    position: absolute;
+    inset: 0;
+    margin: 0;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateX(22px);
+    transition: opacity 320ms ease, transform 320ms ease;
+    will-change: opacity, transform;
+}
+
+.qz-photo-carousel__slide.is-active {
+    z-index: 1;
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateX(0);
+}
+
+.qz-photo-carousel__viewport.is-dragging .qz-photo-carousel__slide {
+    transition: none;
+}
+
+.qz-photo-carousel .qz-photo-carousel__image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    object-fit: cover;
+    object-position: center;
+    pointer-events: none;
+}
+
+.qz-photo-carousel__button {
+    position: absolute;
+    top: 50%;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 1px solid rgba(255, 255, 255, 0.48);
+    border-radius: 50%;
+    background: rgba(15, 23, 42, 0.62);
+    box-shadow: 0 5px 16px rgba(15, 23, 42, 0.24);
+    color: #fff;
+    cursor: pointer;
+    transform: translateY(-50%);
+    transition: background-color 160ms ease, transform 160ms ease;
+    backdrop-filter: blur(8px);
+}
+
+.qz-photo-carousel__button:hover {
+    background: rgba(15, 23, 42, 0.82);
+    transform: translateY(-50%) scale(1.06);
+}
+
+.qz-photo-carousel__button:focus-visible,
+.qz-photo-carousel__dot:focus-visible {
+    outline: 3px solid rgba(255, 255, 255, 0.95);
+    outline-offset: 2px;
+}
+
+.qz-photo-carousel__button--previous {
+    left: 14px;
+}
+
+.qz-photo-carousel__button--next {
+    right: 14px;
+}
+
+.qz-photo-carousel__dots {
+    position: absolute;
+    bottom: 14px;
+    left: 50%;
+    z-index: 3;
+    display: flex;
+    gap: 7px;
+    align-items: center;
+    padding: 7px 9px;
+    border-radius: 999px;
+    background: rgba(15, 23, 42, 0.48);
+    transform: translateX(-50%);
+    backdrop-filter: blur(8px);
+}
+
+.qz-photo-carousel__dot {
+    width: 8px;
+    height: 8px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.45);
+    cursor: pointer;
+    transition: background-color 160ms ease, transform 160ms ease;
+}
+
+.qz-photo-carousel__dot.is-active {
+    background: #fff;
+    transform: scale(1.25);
+}
+
+.qz-photo-carousel__status {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+@supports not (aspect-ratio: 3 / 2) {
+    .qz-photo-carousel__viewport {
+        height: 0;
+        padding-top: 66.6667%;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .qz-photo-carousel__button {
+        width: 40px;
+        height: 40px;
+    }
+
+    .qz-photo-carousel__button--previous {
+        left: 9px;
+    }
+
+    .qz-photo-carousel__button--next {
+        right: 9px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .qz-photo-carousel__slide,
+    .qz-photo-carousel__button,
+    .qz-photo-carousel__dot {
+        transition: none;
+    }
+}

@@ -1,5 +1,5 @@
 param(
-    [ValidateSet("all", "en", "zh", "systems")]
+    [ValidateSet("all", "en", "zh", "systems", "nlp")]
     [string]$Target = "all"
 )
 
@@ -56,6 +56,21 @@ try {
         }
         Copy-Item -LiteralPath (Join-Path $buildDir "CV_systems.pdf") `
             -Destination (Join-Path $sourceDir "CV_systems.pdf") -Force
+    }
+
+    if ($Target -in @("all", "nlp")) {
+        pdflatex -interaction=nonstopmode -halt-on-error -file-line-error `
+            -output-directory=build CV_nlp.tex
+        if ($LASTEXITCODE -ne 0) {
+            throw "Compilation failed for CV_nlp.tex"
+        }
+        pdflatex -interaction=nonstopmode -halt-on-error -file-line-error `
+            -output-directory=build CV_nlp.tex
+        if ($LASTEXITCODE -ne 0) {
+            throw "Second compilation failed for CV_nlp.tex"
+        }
+        Copy-Item -LiteralPath (Join-Path $buildDir "CV_nlp.pdf") `
+            -Destination (Join-Path $sourceDir "CV_nlp.pdf") -Force
     }
 
     Write-Host "CV build complete ($Target): $sourceDir"
