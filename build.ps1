@@ -1,5 +1,5 @@
 param(
-    [ValidateSet("all", "en", "zh", "systems", "nlp")]
+    [ValidateSet("all", "en", "zh", "systems", "nlp", "uw")]
     [string]$Target = "all"
 )
 
@@ -41,6 +41,16 @@ try {
             -Destination (Join-Path $sourceDir "CV_zh.pdf") -Force
         Copy-Item -LiteralPath (Join-Path $sourceDir "CV_zh.pdf") `
             -Destination (Join-Path $webCvDir "CV_zh.pdf") -Force
+    }
+
+    if ($Target -in @("uw")) {
+        latexmk -pdf -interaction=nonstopmode -halt-on-error -file-line-error `
+            -outdir=build CV_uw_msece_pmp.tex
+        if ($LASTEXITCODE -ne 0) {
+            throw "Compilation failed for CV_uw_msece_pmp.tex"
+        }
+        Copy-Item -LiteralPath (Join-Path $buildDir "CV_uw_msece_pmp.pdf") `
+            -Destination (Join-Path $sourceDir "CV_uw_msece_pmp.pdf") -Force
     }
 
     if ($Target -in @("all", "systems")) {
