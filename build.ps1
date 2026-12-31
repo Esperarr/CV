@@ -1,5 +1,5 @@
 param(
-    [ValidateSet("all", "en", "zh", "systems", "nlp", "uw")]
+    [ValidateSet("all", "en", "zh", "systems", "nlp", "huadb", "uw")]
     [string]$Target = "all"
 )
 
@@ -81,6 +81,16 @@ try {
         }
         Copy-Item -LiteralPath (Join-Path $buildDir "CV_nlp.pdf") `
             -Destination (Join-Path $sourceDir "CV_nlp.pdf") -Force
+    }
+
+    if ($Target -in @("all", "huadb")) {
+        latexmk -pdf -interaction=nonstopmode -halt-on-error -file-line-error `
+            -outdir=build CV_huadb.tex
+        if ($LASTEXITCODE -ne 0) {
+            throw "Compilation failed for CV_huadb.tex"
+        }
+        Copy-Item -LiteralPath (Join-Path $buildDir "CV_huadb.pdf") `
+            -Destination (Join-Path $sourceDir "CV_huadb.pdf") -Force
     }
 
     Write-Host "CV build complete ($Target): $sourceDir"
